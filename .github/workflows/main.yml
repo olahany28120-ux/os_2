@@ -12,6 +12,8 @@ jobs:
         run: pwd
       - name: "printing name"
         run: echo Ola
+      - name: "printing files"
+        run: ls
 
 
 
