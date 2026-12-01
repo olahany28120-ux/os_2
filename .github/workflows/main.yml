@@ -8,9 +8,9 @@ jobs:
     runs-on: ubuntu-latest
 
     steps:
-      - name:"printing path"
+      - name: "printing path"
         run: pwd
-      - name:"printing name"
+      - name: "printing name"
         run: echo Ola
 
 
