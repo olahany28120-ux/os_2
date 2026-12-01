@@ -14,7 +14,7 @@ jobs:
         run: echo Ola
       - name: "printing files before"
         run: ls
-      - users: actions/checkout@v3
+      - uses: actions/checkout@v3
 
       - name: "printing files after"
         run: ls
